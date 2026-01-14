@@ -1,0 +1,4 @@
+pyrogram==2.0.106
+telebot==0.0.5
+pyTelegramBotAPI==4.15.1
+certifi==2023.11.17
